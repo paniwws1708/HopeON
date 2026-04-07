@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+main {
+    display: flex;
+    height: 100vh;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.form-section1 {
+    flex: 1;
+    background-color: #356B45; /* hijau deep */
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+/* TITLE */
+.form-section1 .title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+/* SUBTITLE */
+.form-section1 .subtitle {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPTION */
+.form-section1 .desc {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.9);
+}
+
+/* FORM */
+.form-section1 form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-section1 input {
+    width: 100%;
+    max-width: 400px;
+    height: 45px;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #E6E6E6;
+    font-size: 14px;
+}
+
+/* BUTTON */
+.form-btn input {
+    background-color: #E4B52C; /* emas */
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    max-width: 150px;
+}
+
+.form-btn input:hover {
+    background-color: #c89c1f;
+}
+
+/* LOGIN LINK */
+.login-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #E4B52C;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.form-section2 {
+    flex: 1;
+    background-color: #F3F4F3; /* hijau-abu soft */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-section2 p {
+    text-align: center;
+    font-weight: 600;
+    color: #356B45;
+    max-width: 400px;
+    margin-top: 30px;
+}
+
+.logo img {
+    width: 250px;
+    height: auto;
+}
